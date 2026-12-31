@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="94.068 41.568 548.864 548.864" role="img" aria-labelledby="title">
+  <title id="title">Monochrome #836042 — centered transparent Crit C. badge with Pi Roam mark</title>
+  <desc>Centered, transparent-background design proposal with a normal margin. Pi Roam mark superimposed with the Crit C.; monochrome artwork uses Modelspoke brown #836042.</desc>
+  <svg x="120" y="100" width="400" height="436" viewBox="60 -1150 1100 1200" preserveAspectRatio="xMidYMid meet" color="#836042">
+    <g transform="scale(1,-1)"><path d="M628 -22Q459 -22 336.5 50.5Q214 123 147.5 252.5Q81 382 81 554Q81 727 147.5 857.0Q214 987 336.5 1059.5Q459 1132 628 1132Q827 1132 960.0 1032.5Q1093 933 1125 760L846 708Q827 795 772.5 845.5Q718 896 631 896Q511 896 449.0 801.5Q387 707 387 555Q387 405 449.0 309.5Q511 214 631 214Q718 214 774.0 266.5Q830 319 848 409L1127 358Q1095 181 962.0 79.5Q829 -22 628 -22Z" fill="#836042"/></g>
+  </svg>
+  <circle cx="555" cy="455" r="55" fill="#836042"/>
+  <svg x="255" y="245" width="130" height="130" viewBox="0 0 560 560" preserveAspectRatio="xMidYMid meet" shape-rendering="crispEdges">
+    <path fill="#836042" d="M560 560H420V280H560V560Z"/>
+    <path fill="#836042" d="M420 0V280H280V140H0V0H420Z"/>
+    <path fill="#836042" d="M140 560H0V140H140V280H280V420H140V560Z"/>
+  </svg>
+</svg>

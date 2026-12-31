@@ -1,0 +1,9 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "americanjeff.crit",
+	"version": "0.1.0",
+	"title": "Crit reviews",
+	"description": "Crit reviews in Pi Roam session tabs.",
+	"icon": "published_with_changes",
+	"requires": ["pi.environments", "pi.harness", "pi.sessions", "pi.transcript"]
+}

@@ -1,0 +1,7 @@
+# Changelog
+
+## [0.1.0]
+
+- Add a Crit reviews tab with authenticated remote access, background daemon startup, a persistent registry, and agent tools.
+- Follow Crit finish events and deliver deduplicated follow-up inputs to the owning session.
+- Support diff, file, plan, PR, MR, and range reviews; live URL and HTML preview are temporarily disabled.
