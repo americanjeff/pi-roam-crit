@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.1.1] - 2026-12-31
+
+- Correct the Add Plugin installation instructions to use the GitHub repository URL.
+
 ## [0.1.0]
 
 - Add a Crit reviews tab with authenticated remote access, background daemon startup, a persistent registry, and agent tools.

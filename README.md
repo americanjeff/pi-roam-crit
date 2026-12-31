@@ -6,23 +6,17 @@ Crit reviews in a [Pi Roam](https://github.com/earendil-works/pi) session tab: r
 
 ## Install
 
-Choose one of the two non-npm sources:
+The easiest way is **Plugins → Add plugin**. Paste this URL into the dialog:
+
+`https://github.com/americanjeff/pi-roam-crit`
 
 ### Local folder
 
-Install from this folder with **Plugins → Add plugin**, or run:
+To install from a local folder instead, use **Plugins → Add plugin** with the folder path, or run:
 
 ```sh
 pi-roam plugin install /path/to/pi-roam-crit
 ```
-
-### Git repository
-
-```sh
-pi-roam plugin install git:github.com/americanjeff/pi-roam-crit
-```
-
-You can also paste either source into **Plugins → Add plugin**.
 
 Crit 0.25.1 or newer and Pi Roam 1.12 or newer are required. Reviews currently start on **This device**.
 
