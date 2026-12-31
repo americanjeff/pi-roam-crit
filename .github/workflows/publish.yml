@@ -1,0 +1,46 @@
+name: Publish
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      CHROMIUM_BIN: /usr/bin/google-chrome
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '26.15.1'
+          registry-url: 'https://registry.npmjs.org'
+          package-manager-cache: false
+      - name: Check tag matches package version
+        run: |
+          tag="${GITHUB_REF_NAME#v}"
+          version="$(node -p "require('./package.json').version")"
+          if [ "$tag" != "$version" ]; then
+            echo "::error::tag v$tag does not match package.json version $version"
+            exit 1
+          fi
+      - name: Install dependencies
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Verify runner Chrome
+        run: |
+          test -x "$CHROMIUM_BIN"
+          "$CHROMIUM_BIN" --version
+      - name: Check
+        run: npm run check
+      - name: Test
+        run: npm test
+      - name: Component tests
+        env:
+          PI_ROAM_BROWSER_TESTS: "1"
+        run: npm run test:page
+      - name: Publish to npm
+        run: npm publish --access public

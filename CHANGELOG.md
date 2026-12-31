@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.1.2] - 2026-12-31
+
+- Make the plugin available on npm.
+
 ## [0.1.1] - 2026-12-31
 
 - Correct the Add Plugin installation instructions to use the GitHub repository URL.
