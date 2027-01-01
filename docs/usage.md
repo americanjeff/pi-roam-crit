@@ -46,6 +46,6 @@ The server follows Crit's `/api/events` stream. When a reviewer finishes, it sen
 
 Existing Crit command hooks and global configuration are left unchanged.
 
-## Agent skill
+## Agent prompt
 
-The project includes [`.pi/skills/crit-review/SKILL.md`](../.pi/skills/crit-review/SKILL.md), which tells agents to use this plugin for **“review this with crit”** instead of launching a separate foreground Crit process.
+The worker adds a `crit` prompt section with Crit usage guidance automatically when the plugin is loaded. It covers review triggers, target selection, tab opening, finish feedback, round completion, and stopping reviews.

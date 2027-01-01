@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.1.4] - 2026-12-31
+
+- Replace the separate Crit skill file with automatic agent prompt guidance.
+
 ## [0.1.3] - 2026-12-31
 
 - Publish `pi-roam-crit` on npm using trusted publishing.

@@ -10,15 +10,7 @@ The easiest way is **Plugins → Add plugin**. Paste this URL into the dialog:
 
 `https://github.com/americanjeff/pi-roam-crit`
 
-### Local folder
-
-To install from a local folder instead, use **Plugins → Add plugin** with the folder path, or run:
-
-```sh
-pi-roam plugin install /path/to/pi-roam-crit
-```
-
-Crit 0.25.1 or newer and Pi Roam 1.12 or newer are required. Reviews currently start on **This device**.
+Crit 0.25.1 or newer and Pi Roam 1.12 or newer are required. Note that remote machine support is not yet implemented, so reviews cannot currently start for sessions running on a different machine from the one running Pi Roam.
 
 ## Use
 
@@ -28,4 +20,4 @@ Open **Add a view → Crit reviews**, or ask an agent to **“review this with c
 - [Security and limitations](docs/security.md)
 - [Architecture](docs/architecture.md)
 - [Development](docs/development.md)
-- [Agent skill](.pi/skills/crit-review/SKILL.md)
+- [Agent prompt](docs/usage.md#agent-prompt)
