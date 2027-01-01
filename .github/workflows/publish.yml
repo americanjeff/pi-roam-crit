@@ -3,6 +3,7 @@ name: Publish
 on:
   push:
     tags: ['v*']
+  workflow_dispatch:
 
 permissions:
   id-token: write
@@ -22,11 +23,13 @@ jobs:
           package-manager-cache: false
       - name: Check tag matches package version
         run: |
-          tag="${GITHUB_REF_NAME#v}"
-          version="$(node -p "require('./package.json').version")"
-          if [ "$tag" != "$version" ]; then
-            echo "::error::tag v$tag does not match package.json version $version"
-            exit 1
+          if [ "$GITHUB_REF_TYPE" = "tag" ]; then
+            tag="${GITHUB_REF_NAME#v}"
+            version="$(node -p "require('./package.json').version")"
+            if [ "$tag" != "$version" ]; then
+              echo "::error::tag v$tag does not match package.json version $version"
+              exit 1
+            fi
           fi
       - name: Install dependencies
         run: npm ci --ignore-scripts --no-audit --no-fund
@@ -43,4 +46,7 @@ jobs:
           PI_ROAM_BROWSER_TESTS: "1"
         run: npm run test:page
       - name: Publish to npm
-        run: npm publish --access public
+        run: |
+          unset NODE_AUTH_TOKEN NPM_TOKEN NPM_CONFIG_USERCONFIG
+          npm install -g npm@latest
+          npm publish --access public
