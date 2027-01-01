@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.1.3] - 2026-12-31
+
+- Publish `pi-roam-crit` on npm using trusted publishing.
+
 ## [0.1.2] - 2026-12-31
 
 - Make the plugin available on npm.
